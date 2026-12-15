@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "vectrix": {
+      "type": "http",
+      "url": "https://vectrix.app/api/mcp/directory"
+    }
+  }
+}

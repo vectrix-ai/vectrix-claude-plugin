@@ -1,0 +1,20 @@
+{
+  "name": "vectrix",
+  "version": "1.2.0",
+  "description": "Find orders, check shipments and make approved changes in your Vectrix projects.",
+  "author": {
+    "name": "Vectrix",
+    "email": "support@vectrix.ai",
+    "url": "https://vectrix.ai"
+  },
+  "homepage": "https://vectrix.app/mcp-support.html",
+  "privacyPolicyUrl": "https://vectrix.ai/legal/privacy-policy",
+  "icon": "./.claude-plugin/icon.png",
+  "license": "Proprietary",
+  "keywords": [
+    "logistics",
+    "transport",
+    "orders",
+    "shipments"
+  ]
+}
